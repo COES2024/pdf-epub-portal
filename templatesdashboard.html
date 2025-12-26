@@ -1,0 +1,11 @@
+<h2>PDF → EPUB Portal</h2>
+
+<form method="post" enctype="multipart/form-data">
+  <input type="file" name="excel" required>
+  <input type="number" name="width" placeholder="Image width (1200)">
+  <button>Start</button>
+</form>
+
+<p>{{ get_flashed_messages()[0] if get_flashed_messages() }}</p>
+
+<a href="/logout">Logout</a>

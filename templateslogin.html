@@ -1,0 +1,7 @@
+<h2>Login</h2>
+<form method="post">
+  <input name="username" placeholder="Username">
+  <input name="password" type="password" placeholder="Password">
+  <button>Login</button>
+</form>
+{{ get_flashed_messages()[0] if get_flashed_messages() }}
